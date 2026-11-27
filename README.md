@@ -17,7 +17,7 @@ A job-search automation system that runs inside your own AI assistant. It takes 
 
 ## Who it is for
 
-- Experienced professionals in the United States whose job search has become a second, unpaid job
+- Experienced professionals in the United States whose job search has become a second, unpaid job: hunting a step up from a job they hold (more pay, a bigger seat), bracing for a layoff, or already between roles
 - People who want applications handled for them, with a human approval before anything is submitted
 - Cleared professionals: a Defense lane opens from your own stated clearance
 
