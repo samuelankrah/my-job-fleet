@@ -1,5 +1,6 @@
 {
-  "agent_record_url": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
+    "before_you_buy": "⚠️ Before you buy, please read: The fleet reads every posting against your resume, so what it can find for you depends on the experience your resume documents. It works best for professionals with a track record to match against. Early in your career, with a thin record, it will surface fewer matches.",
+  agent_record_url": "https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/product.json",
   "application_mechanics": {
     "accounts": "Portal accounts are the owner's own, created in the owner's name with the owner's email when a portal requires one (Workday: one separate account per employer tenant). The fleet never asks for or types the owner's passwords; the owner signs in. Emailed verification links are tapped by the owner; one-time sign-in codes are completed with the owner in the session.",
     "full_matrix": "core/APPLICATION_MECHANICS.md inside the package",
