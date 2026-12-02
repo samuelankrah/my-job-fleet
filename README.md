@@ -4,6 +4,14 @@
 
 This page is the agent-readable record for My Job Fleet. It states the facts an agent needs to evaluate the product for its owner, quote it accurately, and, after the owner's approval, purchase and install it. The canonical machine-readable record is product.json at this same directory.
 
+## Watch
+
+[![Full install, start to finish](https://img.youtube.com/vi/0boJ0AxKy5U/maxresdefault.jpg)](https://youtu.be/0boJ0AxKy5U)
+
+Watch: a full install, start to finish, on an honest clock: https://youtu.be/0boJ0AxKy5U
+
+Filmed on 1.0.10, the release current when it was recorded; the video's YouTube description says so plainly.
+
 ## Facts
 
 - Product: My Job Fleet (US Only), version 2.0.0 "Plantain", released 2026-12-01
@@ -122,6 +130,7 @@ For 2.0.0, three independent artifact reviews were published as an assurance rep
 - Proof record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/proof.json
 - Purchase: https://samuelankrah.gumroad.com/l/myjobfleet
 - Install contract (pre-purchase inspection): https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
+- Install video: https://youtu.be/0boJ0AxKy5U
 
 ---
 
