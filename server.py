@@ -24,7 +24,7 @@ BEFORE_YOU_BUY = (
 
 SERVER_NAME = "io.github.samuelankrah/my-job-fleet"
 SERVER_TITLE = "My Job Fleet"
-SERVER_VERSION = str(RECORD.get("version", "1.0.5"))
+SERVER_VERSION = str(RECORD.get("version", "2.0.0"))
 KNOWN_PROTOCOLS = {"2024-11-05", "2025-03-26", "2025-06-18"}
 
 INSTRUCTIONS = (
