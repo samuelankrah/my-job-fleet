@@ -8,7 +8,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 [![Full install, start to finish](https://img.youtube.com/vi/0boJ0AxKy5U/maxresdefault.jpg)](https://youtu.be/0boJ0AxKy5U)
 
-Watch: a full install, start to finish, on an honest clock: https://youtu.be/0boJ0AxKy5U
+Watch: a full install, start to finish: https://youtu.be/0boJ0AxKy5U
 
 Filmed on 1.0.10, the release current when it was recorded; the video's YouTube description says so plainly.
 
