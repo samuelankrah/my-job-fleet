@@ -33,7 +33,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Artifact: job-fleet.zip, 2,286.3 KB, SHA-256 51ca1972dde9985a1eed158892fec6380b751f25abc0dea566c80c283c93307b. Manifest sequence 7, signed with release key #2 under the maker's root key.
 
-- Maker's root public key fingerprint (ML-DSA-87): e111750275a39432b146733b396a80429a5a37bd6cccb08bd5b7ccea
+- Maker's root public key fingerprint (ML-DSA-87): e111750275a39432b146733b396a80429a5a37bd6e7920dc6cccb08bd5b7ccea
 
 - Coverage: 2,004 employers searched (1,995 of them in the United States) and 430 watched, across 2,021 boards and 34 lanes, most lanes inside a 48-hour rotation and a few on weekly slots
 
