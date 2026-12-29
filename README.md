@@ -17,7 +17,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 ## Facts
 
 
-- Product: My Job Fleet (US Only), version 2.3.0 "Pomegranate", released 2026-12-24
+- Product: My Job Fleet (US Only), version 2.4.0 "Fig", released 2026-12-29
 
 - Seller: Sam Ankrah, fleet owner
 
@@ -31,7 +31,7 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 - Announcements: Substack, https://samuelankrah.substack.com (the sole broadcast channel). Support is by email only: support@myjobfleet.com. The former Discord server is retired and kept as an unmonitored, read-only archive; it is not a support channel and cannot be joined.
 
-- Artifact: job-fleet.zip, 2,265.4 KB, SHA-256 68832fd48e8926c7a8f0615c7a8f2b4b138ecc4b705c4f49d60fa84e7fde897d. Manifest sequence 6, signed with release key #2 under the maker's root key.
+- Artifact: job-fleet.zip, 2,286.3 KB, SHA-256 51ca1972dde9985a1eed158892fec6380b751f25abc0dea566c80c283c93307b. Manifest sequence 7, signed with release key #2 under the maker's root key.
 
 - Maker's root public key fingerprint (ML-DSA-87): e111750275a39432b146733b396a80429a5a37bd6cccb08bd5b7ccea
 
@@ -71,9 +71,9 @@ This page is the agent-readable record for My Job Fleet. It states the facts an 
 
 2. Complete the purchase at the purchase URL with the owner's payment method. The owner receives the zip through the register they purchased from.
 
-3. Verify the downloaded zip: its SHA-256 must equal 68832fd48e8926c7a8f0615c7a8f2b4b138ecc4b705c4f49d60fa84e7fde897d, and the package's signed release manifest must verify against the maker's root key (fingerprint in Facts above).
+3. Verify the downloaded zip: its SHA-256 must equal 51ca1972dde9985a1eed158892fec6380b751f25abc0dea566c80c283c93307b, and the package's signed release manifest must verify against the maker's root key (fingerprint in Facts above).
 
-4. Install: the owner pastes their purchase delivery link into a chat with their assistant and sends exactly: "Install and set up my job fleet from this delivery link." The assistant fetches the package and verifies it against the maker's signed release manifest before unpacking. The assistant follows SETUP.md inside the package (3 steps) and reads agent_install.json at the zip root for the structured contract. The same contract is published next to this record for pre-purchase inspection: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json
+4. Install: the owner pastes one line into a chat with their assistant: "Install My Job Fleet. Start from the maker's record: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json — Follow its install instructions. Verify the maker's signature before installing anything, and tell me what you verified." The assistant fetches the current signed package from the public release the record names and verifies it against the maker's signed release manifest before unpacking. The assistant follows SETUP.md inside the package (3 steps) and reads agent_install.json at the zip root for the structured contract. The same contract is published next to this record for pre-purchase inspection: https://samuelankrah.github.io/autonomous-trust-platform/my-job-fleet/agent_install.json. The Gumroad download remains the manual fallback.
 
 5. First run: the owner sends "run my first fleet sweep". Updates: the fleet checks this record at most once a week and offers updates in the Fleet Report; the owner approves, and the fleet verifies and installs.
 
